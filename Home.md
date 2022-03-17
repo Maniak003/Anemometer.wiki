@@ -1,6 +1,6 @@
 # Ультразвуковой анемометр.
 
-Настройка dhcp сервера.
+[Настройка dhcp сервера.](https://github.com/Maniak003/DoZer/wiki/dhcpsetting)
 
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/result.png]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/boardA.png]]
