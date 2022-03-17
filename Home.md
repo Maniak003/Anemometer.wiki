@@ -1,5 +1,7 @@
 # Ультразвуковой анемометр.
 
+[Описание](https://github.com/Maniak003/Anemometer/wiki/Description)
+
 [Настройка dhcp сервера.](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting)
 
 [Настройка Zabbix сервера](https://github.com/Maniak003/Anemometer/wiki/ZabbixSetting)
