@@ -1,3 +1,7 @@
+# Ультразвуковой анемометр.
+
+Настройка dhcp сервера.
+
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/result.png]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/boardA.png]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/boardB.png]]
