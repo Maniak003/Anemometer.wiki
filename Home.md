@@ -2,6 +2,8 @@
 
 [Настройка dhcp сервера.](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting)
 
+[Настройка Zabbix сервера](https://github.com/Maniak003/Anemometer/wiki/ZabbixSetting)
+
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/result.png]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/boardA.png]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/boardB.png]]
