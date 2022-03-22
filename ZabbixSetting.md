@@ -1,6 +1,6 @@
 # Настройка Zabbix сервера.
 
-Элемент данных: "Zabbix trupper"<br>
+Элемент данных: "Zabbix trapper"<br>
 Ключ: ALTIM_DIRECT -- напрвления ветра в градусах. От 0 до 359.<br>
 Ключ: ALTIM_SPEED -- скорость ветра в м/с.<br>
 Оба значения -- float.<br>
