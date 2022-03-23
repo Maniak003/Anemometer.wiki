@@ -7,7 +7,7 @@
 [Настройка Zabbix сервера](https://github.com/Maniak003/Anemometer/wiki/ZabbixSetting)
 
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/result.png]]
-[[https://github.com/Maniak003/Anemometer/blob/main/Documents/boardA.png]]
-[[https://github.com/Maniak003/Anemometer/blob/main/Documents/boardB.png]]
-[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220202_125037.jpg]]
+[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220320_121318.jpg]]
+[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220320_154554.jpg]]
+[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220308_124159.jpg]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220220_214210.jpg]]
