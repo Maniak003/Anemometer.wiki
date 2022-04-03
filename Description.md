@@ -7,7 +7,7 @@
 
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220105_221915.jpg]]
 
-Сигналы передатчика и приемника.
+Сигналы передатчика и приемника на входе компаратора.
 
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/pic_127_2.jpg]]
 
