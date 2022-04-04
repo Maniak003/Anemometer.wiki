@@ -6,6 +6,8 @@
 
 [Настройка Zabbix сервера](https://github.com/Maniak003/Anemometer/wiki/ZabbixSetting)
 
+[Температурный сенсор](https://github.com/Maniak003/Anemometer/wiki/Temperature-sensor)
+
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/result.png]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220320_121318.jpg]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220320_154554.jpg]]
