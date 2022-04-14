@@ -5,6 +5,8 @@
 Ключ: ALTIM_SPEED -- скорость ветра в м/с.<br>
 Ключ: ALTIM_MAXSPEED -- максимальная скорость ветра в м/с.<br>
 Ключ: ALTIM_TEMPERATURE -- Температура в градусах цельсия.<br>
+Ключ: ALTIM_PRESSURE -- Давление в мм Hg.<br>
+Ключ: ALTIM_HUMIDITY -- Влажность в %.<br>
 Все значения -- float.<br>
 У меня используется HOST -- Ed, вы можете настроить любой другой hostname. Этот параметер прописан в исходнике программы для stm32f103.<br>
 IP адрес сервера zabbix [настраивается](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting) в DHCP сервере.
