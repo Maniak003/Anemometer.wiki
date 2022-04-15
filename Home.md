@@ -16,4 +16,4 @@
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220308_124159.jpg]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220220_214210.jpg]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220410_160630.jpg]]
-[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220415_115925.jpg]]
+[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220415_115932.jpg]]
