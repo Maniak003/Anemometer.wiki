@@ -4,6 +4,8 @@
 
 [Настройка dhcp сервера.](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting)
 
+[Сборка ультразвукового модуля.](https://github.com/Maniak003/Anemometer/wiki/Assemble-transmiters)
+
 [Настройка Zabbix сервера](https://github.com/Maniak003/Anemometer/wiki/ZabbixSetting)
 
 [Температурный сенсор](https://github.com/Maniak003/Anemometer/wiki/Temperature-sensor)
