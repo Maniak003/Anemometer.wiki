@@ -7,3 +7,9 @@
 Данные с BME280
 
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/Screenshot_20220416-125117.png]]
+
+Установка BME280 в корпус.
+
+[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220416_182753.jpg]]
+[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220416_183042.jpg]]
+[[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220416_184421.jpg]]
