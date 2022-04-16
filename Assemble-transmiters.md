@@ -23,7 +23,7 @@
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220416_172011.jpg]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220416_172027.jpg]]
 
-Ультразвукойвые излучатели в сборе.
+Ультразвуковые излучатели в сборе.
 
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220416_172209.jpg]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220416_172824.jpg]]
