@@ -2,15 +2,17 @@
 
 [Описание](https://github.com/Maniak003/Anemometer/wiki/Description)
 
-[Настройка dhcp сервера.](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting)
-
 [Сборка ультразвукового модуля.](https://github.com/Maniak003/Anemometer/wiki/Assemble-transmiters)
+
+[Калибровка](https://github.com/Maniak003/Anemometer/wiki/Calibrate)
+
+[Настройка dhcp сервера.](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting)
 
 [Настройка Zabbix сервера](https://github.com/Maniak003/Anemometer/wiki/ZabbixSetting)
 
 [Температурный сенсор](https://github.com/Maniak003/Anemometer/wiki/Temperature-sensor)
 
-[Калибровка](https://github.com/Maniak003/Anemometer/wiki/Calibrate)
+
 
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/result.png]]
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/IMG_20220320_121318.jpg]]
