@@ -8,7 +8,6 @@
 Ключ: ALTIM_PRESSURE -- Давление в мм Hg. Доступно при использовании BME280.<br>
 Ключ: ALTIM_HUMIDITY -- Относительная влажность в %. Доступно при использовании BME280.<br>
 Все значения -- float.<br>
-У меня используется HOST -- Ed, вы можете настроить любой другой hostname. Этот параметер прописан в исходнике программы для stm32f103.<br>
-IP адрес сервера zabbix [настраивается](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting) в DHCP сервере.
+IP адрес сервера zabbix и hostname [настраиваются](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting) на DHCP сервере.
 
 [[https://github.com/Maniak003/Anemometer/blob/main/Documents/zabbix.png]]
