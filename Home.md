@@ -4,7 +4,7 @@
 
 [Сборка ультразвукового модуля.](https://github.com/Maniak003/Anemometer/wiki/Assemble-transmiters)
 
-[Калибровка](https://github.com/Maniak003/Anemometer/wiki/Calibrate)
+[Калибровка/Тестирование](https://github.com/Maniak003/Anemometer/wiki/Calibrate-testing)
 
 [Настройка dhcp сервера.](https://github.com/Maniak003/Anemometer/wiki/DHCPSetting)
 
